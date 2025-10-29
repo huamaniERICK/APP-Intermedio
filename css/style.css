@@ -1,0 +1,87 @@
+:root {
+    --orange:#d76b30;
+    --lightOrange: #f4a261;
+    --veryLightOrange: #f5bdb2;
+    --gray: #7d7d7d;
+    --white:#ffffff;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, Sans-serif;
+    background-color: var(--orange);
+}
+.logo {
+    width: 300px;
+    position: absolute;
+    top: 0px;
+    left:30px;
+}
+h1 {
+    color: var(--white);
+    margin-top: 100px;
+    text-align: center;
+} 
+form {
+    border: 1px solid;
+    width: 400px;
+    margin: 45px auto;
+    text-align: center;
+    border-radius: 5px;
+}
+form input[type="text"] {
+    background-color: var(--orange);
+    color: var(--white);
+    border-style: none;
+    font-size: 1.5rem;
+}
+form input[type="text"]::placeholder{
+    color:var(--veryLightOrange)
+}
+form input[type="text"]:focus{
+    outline: none;
+}
+form input[type="submit"]{
+    font-size: 2em;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border-style: none;
+    color: var(--orange)
+}form input[type="submit"]:hover{
+    background-color: var(--veryLightOrange);
+    color:var(--white);
+    cursor: pointer;
+}
+.contenedor-lista {
+    width: 400px;
+    margin: 0 auto;
+}
+.contenedor-tarea {
+    background-color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    padding: 16px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color:var(--gray)
+}
+.botonEliminar {
+    width: 25px;
+    height: 25px;
+}
+.botonEliminar:hover{
+    cursor:pointer;
+    width: 30px;
+    height: 30px;
+}
+#stats{
+    margin-top: 25px;
+    font-style: 1.3rem;
+    color: var(--veryLightOrange);
+    text-align:center;
+}
